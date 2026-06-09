@@ -8,8 +8,8 @@
 
 > **Terminal in action:**
 
-![CLI Demo](<img width="1032" height="307" alt="Screenshot 2026-06-09 221436" src="https://github.com/user-attachments/assets/880c895b-8896-4fbe-95c0-98e8a27177a2" />
-)
+<img width="1032" height="307" alt="Screenshot 2026-06-09 221436" src="https://github.com/user-attachments/assets/febf133b-e40b-4c93-8f8d-be561969591b" />
+
 
 > _Ask questions like: "What do people say about the pasta?" or "Which dishes get the most complaints?"_
 
