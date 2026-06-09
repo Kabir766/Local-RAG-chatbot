@@ -1,3 +1,4 @@
 langchaim
 langchain-ollama
 lanchain-chroma
+pandas
