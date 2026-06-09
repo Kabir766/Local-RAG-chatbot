@@ -1,4 +1,4 @@
-# 🍽️ Local AI Agent — Restaurant Review Chatbot
+# 🍽️ Local RAG AI Agent — Restaurant Review Chatbot
 
 > A locally-running RAG-powered chatbot that lets you query restaurant reviews using natural language. No cloud APIs. No data leaving your machine.
 
